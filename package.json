@@ -1,0 +1,16 @@
+{
+  "name": "salud-y-vida-gimnasio",
+  "version": "1.0.0",
+  "description": "Aplicación web para gimnasio femenino Salud y Vida",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js",
+    "dev": "nodemon servidor.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.6.0",
+    "nodemailer": "^6.10.1"
+  }
+}
